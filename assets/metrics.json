@@ -1,0 +1,24 @@
+{
+  "dataset_train_samples": 480,
+  "dataset_test_samples": 160,
+  "standard_cnn": {
+    "trainable_params": 23668,
+    "model_size_kb": 92.45,
+    "conv_macs": 10027008,
+    "conv_mflops": 20.054,
+    "test_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "cpu_latency_ms": 1.291
+  },
+  "depthwise_separable_cnn": {
+    "trainable_params": 3501,
+    "model_size_kb": 13.68,
+    "conv_macs": 1372160,
+    "conv_mflops": 2.744,
+    "test_accuracy": 0.9938,
+    "macro_f1": 0.9937,
+    "cpu_latency_ms": 1.728
+  },
+  "parameter_reduction_pct": 85.21,
+  "compute_reduction_pct": 86.32
+}
